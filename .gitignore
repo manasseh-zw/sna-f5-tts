@@ -1,0 +1,54 @@
+# Data & Models
+data/
+ckpts/
+outputs/
+wandb/
+F5-TTS/
+tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+.envrc
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.hf-cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+tensorboard/
+checkpoint_samples/
+
+# Env
+.env
+.env.*
+
+# Local test artifacts
+*.wav
+*.mp3
+*.ogg
+*.flac
+source.txt
+outputs/local_hf_test/
+
+# Local env/tooling
+.venv/
+.hf-cache/
