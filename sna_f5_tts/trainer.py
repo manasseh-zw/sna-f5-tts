@@ -411,7 +411,7 @@ class F5Trainer:
         logger.info("F5 TTS — Custom Training Loop")
         logger.info("=" * 60)
 
-        from f5_tts.utils import seed_everything
+        from sna_f5_tts.utils import seed_everything
 
         seed_everything(self.config.seed)
 

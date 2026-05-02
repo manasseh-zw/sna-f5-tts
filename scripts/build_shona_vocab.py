@@ -42,9 +42,9 @@ from pathlib import Path
 # Make the project root importable regardless of CWD
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from f5_tts.tokenizer import ShonaTokenizer
-from f5_tts.tokenizer.vocab_builder import VocabBuilder
-from f5_tts.utils import setup_logging
+from sna_f5_tts.tokenizer import ShonaTokenizer
+from sna_f5_tts.tokenizer.vocab_builder import VocabBuilder
+from sna_f5_tts.utils import setup_logging
 
 logger = logging.getLogger(__name__)
 
@@ -61,6 +61,10 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--text_col", type=str, default="text",
         help="Name of the text column in the metadata CSV",
+    )
+    parser.add_argument(
+        "--delimiter", type=str, default="|",
+        help="CSV delimiter used by the metadata file, e.g. '|' or ','",
     )
     parser.add_argument(
         "--output_dir", type=str, default="data/shona",
@@ -118,6 +122,7 @@ def main() -> None:
     stats = vb.analyse_corpus(
         metadata_path=args.metadata,
         text_col=args.text_col,
+        delimiter=args.delimiter,
         max_rows=args.max_rows,
     )
     vb.print_report(stats)
@@ -131,6 +136,7 @@ def main() -> None:
             metadata_path=args.metadata,
             output_txt=corpus_txt,
             text_col=args.text_col,
+            delimiter=args.delimiter,
         )
         new_tokens = vb.extend_with_bpe(
             corpus_txt=corpus_txt,

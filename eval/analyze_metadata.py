@@ -27,7 +27,7 @@ from eval.common import (  # noqa: E402
     truncate_text,
     write_json,
 )
-from f5_tts.tokenizer import ShonaTokenizer  # noqa: E402
+from sna_f5_tts.tokenizer import ShonaTokenizer  # noqa: E402
 
 SENTENCE_RE = re.compile(r"[.!?]+")
 

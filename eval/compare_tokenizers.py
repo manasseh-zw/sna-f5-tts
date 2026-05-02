@@ -29,7 +29,7 @@ from eval.common import (  # noqa: E402
     truncate_text,
     write_json,
 )
-from f5_tts.tokenizer import ShonaTokenizer  # noqa: E402
+from sna_f5_tts.tokenizer import ShonaTokenizer  # noqa: E402
 
 
 class CharacterBaselineTokenizer:
@@ -320,4 +320,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

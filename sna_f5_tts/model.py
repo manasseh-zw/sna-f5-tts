@@ -368,7 +368,7 @@ class F5TTS:
         Returns:
             Generated audio tensor [1, T] at 24kHz
         """
-        from f5_tts.utils import normalize_text
+        from sna_f5_tts.utils import normalize_text
 
         # Normalize text
         text = normalize_text(text)

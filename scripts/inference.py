@@ -44,7 +44,7 @@ import soundfile as sf
 # Add project root to path
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from f5_tts.utils import (
+from sna_f5_tts.utils import (
     setup_logging,
     normalize_text,
     load_audio,
@@ -468,10 +468,7 @@ class F5Inference:
         logger.info(f"Loading F5 TTS model from {self.checkpoint_path}...")
 
         try:
-            from f5_tts.infer.utils_infer import (
-                load_model,
-                load_vocoder,
-            )
+            from f5_tts.infer.utils_infer import load_model
             from f5_tts.model import DiT
 
             # Load vocoder
@@ -525,7 +522,7 @@ class F5Inference:
 
     def _load_model_local(self):
         """Load repo-local checkpoints, including LoRA fine-tune outputs."""
-        from f5_tts.model import F5TTS, F5TTSConfig
+        from sna_f5_tts.model import F5TTS, F5TTSConfig
         import torch
 
         checkpoint = torch.load(

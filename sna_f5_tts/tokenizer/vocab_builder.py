@@ -46,8 +46,8 @@ class VocabBuilder:
 
     Example
     -------
-    >>> from f5_tts.tokenizer import ShonaTokenizer
-    >>> from f5_tts.tokenizer.vocab_builder import VocabBuilder
+    >>> from sna_f5_tts.tokenizer import ShonaTokenizer
+    >>> from sna_f5_tts.tokenizer.vocab_builder import VocabBuilder
     >>> tok = ShonaTokenizer()
     >>> vb = VocabBuilder(tok)
     >>> stats = vb.analyse_corpus("data/shona/metadata.csv", text_col="text")
@@ -250,7 +250,7 @@ class VocabBuilder:
 
         # Define user-defined symbols: our hand-crafted Shona tokens so that
         # BPE never splits them (e.g. "sv" stays as one token, not "s"+"v")
-        from f5_tts.tokenizer.shona_tokenizer import (
+        from sna_f5_tts.tokenizer.shona_tokenizer import (
             _SHONA_MULTI, _SPECIAL_TOKENS, _SPACE,
         )
         user_defined = list(_SHONA_MULTI)

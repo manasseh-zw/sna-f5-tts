@@ -38,9 +38,9 @@ import torch
 # Add project root to path
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from f5_tts.utils import setup_logging, seed_everything, count_parameters
-from f5_tts.model import F5TTS, F5TTSConfig
-from f5_tts.trainer import F5Trainer, TrainingConfig
+from sna_f5_tts.utils import setup_logging, seed_everything, count_parameters
+from sna_f5_tts.model import F5TTS, F5TTSConfig
+from sna_f5_tts.trainer import F5Trainer, TrainingConfig
 
 logger = logging.getLogger(__name__)
 
