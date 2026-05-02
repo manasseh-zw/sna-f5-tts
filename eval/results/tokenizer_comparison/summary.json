@@ -1,0 +1,907 @@
+{
+  "csv_path": "sna-metadata.csv",
+  "rows_analyzed": 15239,
+  "text_column": "transcription",
+  "baseline": {
+    "name": "character_baseline",
+    "total_tokens": 3008999,
+    "tokens_per_utterance": {
+      "count": 15239,
+      "min": 29,
+      "max": 488,
+      "mean": 197.453835553514,
+      "median": 191,
+      "p95": 311.0
+    },
+    "tokens_per_second": {
+      "count": 15234,
+      "min": 1.2958847393881223,
+      "max": 18.13664596273292,
+      "mean": 10.61176282871911,
+      "median": 10.631115303811256,
+      "p95": 14.035087719298245
+    },
+    "frames_per_token": {
+      "count": 15234,
+      "min": 5.169092465753424,
+      "max": 72.34439695945946,
+      "mean": 9.273748510552057,
+      "median": 8.818453881048386,
+      "p95": 13.49412173597679
+    },
+    "top_tokens": [
+      {
+        "item": "a",
+        "count": 450436
+      },
+      {
+        "item": " ",
+        "count": 353124
+      },
+      {
+        "item": "i",
+        "count": 260625
+      },
+      {
+        "item": "e",
+        "count": 188042
+      },
+      {
+        "item": "u",
+        "count": 184839
+      },
+      {
+        "item": "r",
+        "count": 169341
+      },
+      {
+        "item": "n",
+        "count": 164920
+      },
+      {
+        "item": "k",
+        "count": 144328
+      },
+      {
+        "item": "m",
+        "count": 141776
+      },
+      {
+        "item": "o",
+        "count": 108993
+      },
+      {
+        "item": "v",
+        "count": 96134
+      },
+      {
+        "item": "h",
+        "count": 90295
+      },
+      {
+        "item": "w",
+        "count": 84387
+      },
+      {
+        "item": "z",
+        "count": 82783
+      },
+      {
+        "item": "t",
+        "count": 76540
+      },
+      {
+        "item": "d",
+        "count": 68235
+      },
+      {
+        "item": "s",
+        "count": 58398
+      },
+      {
+        "item": "p",
+        "count": 48911
+      },
+      {
+        "item": "b",
+        "count": 45882
+      },
+      {
+        "item": "y",
+        "count": 43119
+      },
+      {
+        "item": ".",
+        "count": 41798
+      },
+      {
+        "item": "g",
+        "count": 39900
+      },
+      {
+        "item": "c",
+        "count": 36166
+      },
+      {
+        "item": "f",
+        "count": 15542
+      },
+      {
+        "item": ",",
+        "count": 7666
+      },
+      {
+        "item": "j",
+        "count": 4537
+      },
+      {
+        "item": "l",
+        "count": 673
+      },
+      {
+        "item": "\"",
+        "count": 594
+      },
+      {
+        "item": "-",
+        "count": 563
+      },
+      {
+        "item": "'",
+        "count": 313
+      }
+    ]
+  },
+  "custom": {
+    "name": "shona_orthographic_tokenizer",
+    "total_tokens": 2757195,
+    "tokens_per_utterance": {
+      "count": 15239,
+      "min": 27,
+      "max": 446,
+      "mean": 180.93017914561324,
+      "median": 175,
+      "p95": 285.0
+    },
+    "tokens_per_second": {
+      "count": 15234,
+      "min": 1.1715217857655684,
+      "max": 16.568047337278106,
+      "mean": 9.725580689651947,
+      "median": 9.757694826457106,
+      "p95": 12.822104018912523
+    },
+    "frames_per_token": {
+      "count": 15234,
+      "min": 5.658482142857143,
+      "max": 80.02412002840909,
+      "mean": 10.112708823439837,
+      "median": 9.607802013422818,
+      "p95": 14.657262276925971
+    },
+    "unk_tokens": 1448,
+    "unk_rate": 0.0005251714151519932,
+    "utterances_with_unk": 733,
+    "utterance_unk_rate": 0.04810026904652536,
+    "multigraph_token_share": 0.08848848195357964,
+    "top_tokens": [
+      {
+        "item": "a",
+        "count": 450436
+      },
+      {
+        "item": " ",
+        "count": 353124
+      },
+      {
+        "item": "i",
+        "count": 260625
+      },
+      {
+        "item": "e",
+        "count": 188042
+      },
+      {
+        "item": "u",
+        "count": 184839
+      },
+      {
+        "item": "r",
+        "count": 169341
+      },
+      {
+        "item": "k",
+        "count": 144328
+      },
+      {
+        "item": "m",
+        "count": 111830
+      },
+      {
+        "item": "o",
+        "count": 108993
+      },
+      {
+        "item": "n",
+        "count": 107135
+      },
+      {
+        "item": "w",
+        "count": 78440
+      },
+      {
+        "item": "t",
+        "count": 69341
+      },
+      {
+        "item": "v",
+        "count": 52351
+      },
+      {
+        "item": "p",
+        "count": 43299
+      },
+      {
+        "item": ".",
+        "count": 41798
+      },
+      {
+        "item": "dz",
+        "count": 36267
+      },
+      {
+        "item": "ch",
+        "count": 35529
+      },
+      {
+        "item": "y",
+        "count": 35454
+      },
+      {
+        "item": "s",
+        "count": 34980
+      },
+      {
+        "item": "zv",
+        "count": 28194
+      },
+      {
+        "item": "mb",
+        "count": 25669
+      },
+      {
+        "item": "g",
+        "count": 22733
+      },
+      {
+        "item": "ng",
+        "count": 17167
+      },
+      {
+        "item": "nd",
+        "count": 14302
+      },
+      {
+        "item": "nh",
+        "count": 12364
+      },
+      {
+        "item": "f",
+        "count": 9930
+      },
+      {
+        "item": "bh",
+        "count": 9118
+      },
+      {
+        "item": "b",
+        "count": 9112
+      },
+      {
+        "item": "sh",
+        "count": 8901
+      },
+      {
+        "item": "h",
+        "count": 8625
+      }
+    ],
+    "top_multigraph_tokens": [
+      {
+        "item": "dz",
+        "count": 36267
+      },
+      {
+        "item": "ch",
+        "count": 35529
+      },
+      {
+        "item": "zv",
+        "count": 28194
+      },
+      {
+        "item": "mb",
+        "count": 25669
+      },
+      {
+        "item": "ng",
+        "count": 17167
+      },
+      {
+        "item": "nd",
+        "count": 14302
+      },
+      {
+        "item": "nh",
+        "count": 12364
+      },
+      {
+        "item": "bh",
+        "count": 9118
+      },
+      {
+        "item": "sh",
+        "count": 8901
+      },
+      {
+        "item": "dh",
+        "count": 6330
+      },
+      {
+        "item": "sw",
+        "count": 5622
+      },
+      {
+        "item": "pf",
+        "count": 5612
+      },
+      {
+        "item": "ny",
+        "count": 4825
+      },
+      {
+        "item": "zh",
+        "count": 4166
+      },
+      {
+        "item": "tsv",
+        "count": 3614
+      },
+      {
+        "item": "nzv",
+        "count": 3600
+      },
+      {
+        "item": "nz",
+        "count": 3294
+      },
+      {
+        "item": "ts",
+        "count": 3203
+      },
+      {
+        "item": "vh",
+        "count": 2832
+      },
+      {
+        "item": "dy",
+        "count": 2458
+      }
+    ]
+  },
+  "delta": {
+    "total_token_reduction": 251804,
+    "token_reduction_pct": 0.08368364363032357,
+    "per_utterance_token_reduction": {
+      "count": 15239,
+      "min": 0,
+      "max": 61,
+      "mean": 16.52365640790078,
+      "median": 15,
+      "p95": 30.0
+    },
+    "per_utterance_token_reduction_pct": {
+      "count": 15239,
+      "min": 0.0,
+      "max": 0.20481927710843373,
+      "mean": 0.08295106344750465,
+      "median": 0.08176100628930817,
+      "p95": 0.12299465240641712
+    },
+    "median_token_reduction_pct": 0.08176100628930817,
+    "frames_per_token_gain": 0.8389603128877798
+  },
+  "unsupported_characters": [
+    {
+      "item": "l",
+      "count": 673
+    },
+    {
+      "item": "x",
+      "count": 24
+    },
+    {
+      "item": "0",
+      "count": 20
+    },
+    {
+      "item": "2",
+      "count": 18
+    },
+    {
+      "item": "1",
+      "count": 17
+    },
+    {
+      "item": "q",
+      "count": 14
+    },
+    {
+      "item": "9",
+      "count": 14
+    },
+    {
+      "item": "4",
+      "count": 11
+    },
+    {
+      "item": "3",
+      "count": 9
+    },
+    {
+      "item": "7",
+      "count": 5
+    },
+    {
+      "item": "8",
+      "count": 4
+    },
+    {
+      "item": "5",
+      "count": 2
+    }
+  ],
+  "sample_rows": [
+    {
+      "source_id": "sna_19487",
+      "speaker_id": "28",
+      "duration": 14.01,
+      "token_reduction": 8,
+      "token_reduction_pct": 5.67,
+      "unk_count": 0,
+      "text_preview": "Mudhuri mikuru mirefu yekuturikidzanwa yakanaka inoratidza kuti pakati pedhorobha sezvo murimo munowanikwa midhuri yakadai yakanaka zvakadai.",
+      "normalised_preview": "mudhuri mikuru mirefu yekuturikidzanwa yakanaka inoratidza kuti pakati pedhorobha sezvo murimo munowanikwa midhuri yakadai yakanaka zvakadai.",
+      "char_tokens_preview": "m u d h u r i   m i k u r u   m i r e f u   y e k u t u r i",
+      "custom_tokens_preview": "m u dh u r i   m i k u r u   m i r e f u   y e k u t u r i k"
+    },
+    {
+      "source_id": "sna_19442",
+      "speaker_id": "5",
+      "duration": 16.53,
+      "token_reduction": 15,
+      "token_reduction_pct": 9.43,
+      "unk_count": 0,
+      "text_preview": "Pamagirosa. Panotengeswa kudya kwakabikwa. Pakavakwa chikicheni chine matafura. Muchikicheni umu munevo mabhagidhi machena maviri zvekare pane chiutsi chiripo.",
+      "normalised_preview": "pamagirosa. panotengeswa kudya kwakabikwa. pakavakwa chikicheni chine matafura. muchikicheni umu munevo mabhagidhi machena maviri zvekare pane chiutsi chiripo.",
+      "char_tokens_preview": "p a m a g i r o s a .   p a n o t e n g e s w a   k u d y a",
+      "custom_tokens_preview": "p a m a g i r o s a .   p a n o t e ng e sw a   k u dy a   k w"
+    },
+    {
+      "source_id": "sna_19431",
+      "speaker_id": "30",
+      "duration": 18.09,
+      "token_reduction": 9,
+      "token_reduction_pct": 6.82,
+      "unk_count": 0,
+      "text_preview": "Bapiro rendege rine ruvara rweyero nerutsvuku rakaiswa mufananidzo weshiri,kurutivi pane ndege dzakamira, uye pane mudhuri wakakura.",
+      "normalised_preview": "bapiro rendege rine ruvara rweyero nerutsvuku rakaiswa mufananidzo weshiri,kurutivi pane ndege dzakamira, uye pane mudhuri wakakura.",
+      "char_tokens_preview": "b a p i r o   r e n d e g e   r i n e   r u v a r a   r w e",
+      "custom_tokens_preview": "b a p i r o   r e nd e g e   r i n e   r u v a r a   r w e y"
+    },
+    {
+      "source_id": "sna_19418",
+      "speaker_id": "36",
+      "duration": 18.69,
+      "token_reduction": 14,
+      "token_reduction_pct": 9.72,
+      "unk_count": 0,
+      "text_preview": "Mudhorobha mune motikari dzakawanda dzakamira. Paine munhu mumwe chete ari kupfuura pamugwagwa une tara. Mune dzimba dzemunhurikidzwa nezvitoro.",
+      "normalised_preview": "mudhorobha mune motikari dzakawanda dzakamira. paine munhu mumwe chete ari kupfuura pamugwagwa une tara. mune dzimba dzemunhurikidzwa nezvitoro.",
+      "char_tokens_preview": "m u d h o r o b h a   m u n e   m o t i k a r i   d z a k a",
+      "custom_tokens_preview": "m u dh o r o bh a   m u n e   m o t i k a r i   dz a k a w a nd"
+    },
+    {
+      "source_id": "sna_19464",
+      "speaker_id": "8",
+      "duration": 19.83,
+      "token_reduction": 17,
+      "token_reduction_pct": 9.04,
+      "unk_count": 0,
+      "text_preview": "Mifananidzo mitatu yematura enhumbi, kutaridza munochengeterwa mbatya. Pane magirazi anoshandiswa sechionioni kana munhu apedza kuzora mafuta kana kupfeka, kuti aone kana apfeka...",
+      "normalised_preview": "mifananidzo mitatu yematura enhumbi, kutaridza munochengeterwa mbatya. pane magirazi anoshandiswa sechionioni kana munhu apedza kuzora mafuta kana kupfeka, kuti aone kana apfeka...",
+      "char_tokens_preview": "m i f a n a n i d z o   m i t a t u   y e m a t u r a   e n",
+      "custom_tokens_preview": "m i f a n a n i dz o   m i t a t u   y e m a t u r a   e nh u"
+    },
+    {
+      "source_id": "sna_19499",
+      "speaker_id": "7",
+      "duration": 18.57,
+      "token_reduction": 22,
+      "token_reduction_pct": 9.73,
+      "unk_count": 0,
+      "text_preview": "Dzimba dziri mujinga megomo rine miti yakawanda ine mashizha egirini. Gomo rakareba, dzimba idzi dzine matenga ema masabhesitosi egireyi uye mafafitera. Chidziro chadzo ndedze k...",
+      "normalised_preview": "dzimba dziri mujinga megomo rine miti yakawanda ine mashizha egirini. gomo rakareba, dzimba idzi dzine matenga ema masabhesitosi egireyi uye mafafitera. chidziro chadzo ndedze k...",
+      "char_tokens_preview": "d z i m b a   d z i r i   m u j i n g a   m e g o m o   r i",
+      "custom_tokens_preview": "dz i mb a   dz i r i   m u j i ng a   m e g o m o   r i n e   m"
+    },
+    {
+      "source_id": "sna_19473",
+      "speaker_id": "30",
+      "duration": 23.73,
+      "token_reduction": 8,
+      "token_reduction_pct": 4.85,
+      "unk_count": 0,
+      "text_preview": "Maruva akasiyana siyana. Mamwe akadyarwa pasi, mamwe ari mutinhi rerata mamwe ari mubhakiti guru repurasitiki. Parutivi pane mudhuri wakavakwa nezvidhinha zvakakura.",
+      "normalised_preview": "maruva akasiyana siyana. mamwe akadyarwa pasi, mamwe ari mutinhi rerata mamwe ari mubhakiti guru repurasitiki. parutivi pane mudhuri wakavakwa nezvidhinha zvakakura.",
+      "char_tokens_preview": "m a r u v a   a k a s i y a n a   s i y a n a .   m a m w e",
+      "custom_tokens_preview": "m a r u v a   a k a s i y a n a   s i y a n a .   m a m w e"
+    },
+    {
+      "source_id": "sna_68608",
+      "speaker_id": "2",
+      "duration": 15.3,
+      "token_reduction": 17,
+      "token_reduction_pct": 9.39,
+      "unk_count": 0,
+      "text_preview": "Churu icho chinonyanya kumunya nemujuru chiri kuratidza kuti chiri musango, mune miti pamwe chete nehuswa. Miti haina kunyanya kukurisa zvayo ine mashizha ayo ane ruvara rwe gir...",
+      "normalised_preview": "churu icho chinonyanya kumunya nemujuru chiri kuratidza kuti chiri musango, mune miti pamwe chete nehuswa. miti haina kunyanya kukurisa zvayo ine mashizha ayo ane ruvara rwe gir...",
+      "char_tokens_preview": "c h u r u   i c h o   c h i n o n y a n y a   k u m u n y a",
+      "custom_tokens_preview": "ch u r u   i ch o   ch i n o ny a ny a   k u m u ny a   n e m u j"
+    },
+    {
+      "source_id": "sna_68625",
+      "speaker_id": "29",
+      "duration": 14.58,
+      "token_reduction": 11,
+      "token_reduction_pct": 6.63,
+      "unk_count": 0,
+      "text_preview": "Pane mugwagwa une motokari yakamira. Motokari iyi yakavhurwa gonhi rekumashure nemumwe murume. Necheseri kwemotokari iyi kune dzimba dziriko dzinoita sedzemudhorobha.",
+      "normalised_preview": "pane mugwagwa une motokari yakamira. motokari iyi yakavhurwa gonhi rekumashure nemumwe murume. necheseri kwemotokari iyi kune dzimba dziriko dzinoita sedzemudhorobha.",
+      "char_tokens_preview": "p a n e   m u g w a g w a   u n e   m o t o k a r i   y a k",
+      "custom_tokens_preview": "p a n e   m u g w a g w a   u n e   m o t o k a r i   y a k"
+    },
+    {
+      "source_id": "sna_68646",
+      "speaker_id": "33",
+      "duration": 9.9,
+      "token_reduction": 10,
+      "token_reduction_pct": 10.64,
+      "unk_count": 0,
+      "text_preview": "Mugwagwa wetara, kurudyi kwawo kunoonekwa madhindo emudhudhu uyewo nemadhindo etsoka dzevanhu.",
+      "normalised_preview": "mugwagwa wetara, kurudyi kwawo kunoonekwa madhindo emudhudhu uyewo nemadhindo etsoka dzevanhu.",
+      "char_tokens_preview": "m u g w a g w a   w e t a r a ,   k u r u d y i   k w a w o",
+      "custom_tokens_preview": "m u g w a g w a   w e t a r a ,   k u r u dy i   k w a w o  "
+    },
+    {
+      "source_id": "sna_68609",
+      "speaker_id": "2",
+      "duration": 17.04,
+      "token_reduction": 30,
+      "token_reduction_pct": 13.1,
+      "unk_count": 0,
+      "text_preview": "Shangu mbiri dzakagadzikwa pasi dzine ruvara rwegireyi uye ruchena. Dzakavharikawo mativi ose uye dzinonyanya kupfekwa munguva yekutonhora sezvo dzichidziya. Shangu idzi dzinopf...",
+      "normalised_preview": "shangu mbiri dzakagadzikwa pasi dzine ruvara rwegireyi uye ruchena. dzakavharikawo mativi ose uye dzinonyanya kupfekwa munguva yekutonhora sezvo dzichidziya. shangu idzi dzinopf...",
+      "char_tokens_preview": "s h a n g u   m b i r i   d z a k a g a d z i k w a   p a s",
+      "custom_tokens_preview": "sh a ng u   mb i r i   dz a k a g a dz i k w a   p a s i   dz i n"
+    },
+    {
+      "source_id": "sna_68629",
+      "speaker_id": "18",
+      "duration": 19.71,
+      "token_reduction": 25,
+      "token_reduction_pct": 12.02,
+      "unk_count": 0,
+      "text_preview": "Chanza choruoko chomunhu wechidzimai chirikubudikira zvigunwe zvitatu zvakapendwa mberi kwazvo zviinenzwara dzokuisira. Akapfeka mhete nhatu mumaoko akasiyana dziinemarudzi akas...",
+      "normalised_preview": "chanza choruoko chomunhu wechidzimai chirikubudikira zvigunwe zvitatu zvakapendwa mberi kwazvo zviinenzwara dzokuisira. akapfeka mhete nhatu mumaoko akasiyana dziinemarudzi akas...",
+      "char_tokens_preview": "c h a n z a   c h o r u o k o   c h o m u n h u   w e c h i",
+      "custom_tokens_preview": "ch a nz a   ch o r u o k o   ch o m u nh u   w e ch i dz i m a i  "
+    }
+  ],
+  "top_reduction_examples": [
+    {
+      "source_id": "sna_27019",
+      "speaker_id": "0",
+      "duration": 27.9,
+      "token_reduction": 61,
+      "token_reduction_pct": 14.32,
+      "unk_count": 0,
+      "text_preview": "Zvishongedzo zvinopfekwa nevanhukadzi zvakaiswa pamusoro petafura yemapuranga. Zviviri chimwe chichena chimwe chitema. Zvakagadzirwa nezvuma asi zvakazosanganiswa nezvesimbi zvi...",
+      "normalised_preview": "zvishongedzo zvinopfekwa nevanhukadzi zvakaiswa pamusoro petafura yemapuranga. zviviri chimwe chichena chimwe chitema. zvakagadzirwa nezvuma asi zvakazosanganiswa nezvesimbi zvi...",
+      "char_tokens_preview": "z v i s h o n g e d z o   z v i n o p f e k w a   n e v a n",
+      "custom_tokens_preview": "zv i sh o ng e dz o   zv i n o pf e k w a   n e v a nh u k a dz i  "
+    },
+    {
+      "source_id": "sna_96930",
+      "speaker_id": "28",
+      "duration": 28.77,
+      "token_reduction": 60,
+      "token_reduction_pct": 16.57,
+      "unk_count": 0,
+      "text_preview": "Shangu dzemhando dzakasiyana dzakatsvetwa pazvimasherefu dzichiratidza kuti dziri kutengeswa uye itsva sezvo zhinji dzacho dzichibwinya nezvibhege zvakasiyana zviya zvidoko zvin...",
+      "normalised_preview": "shangu dzemhando dzakasiyana dzakatsvetwa pazvimasherefu dzichiratidza kuti dziri kutengeswa uye itsva sezvo zhinji dzacho dzichibwinya nezvibhege zvakasiyana zviya zvidoko zvin...",
+      "char_tokens_preview": "s h a n g u   d z e m h a n d o   d z a k a s i y a n a   d",
+      "custom_tokens_preview": "sh a ng u   dz e mh a nd o   dz a k a s i y a n a   dz a k a tsv e t"
+    },
+    {
+      "source_id": "sna_21292",
+      "speaker_id": "0",
+      "duration": 29.88,
+      "token_reduction": 54,
+      "token_reduction_pct": 12.92,
+      "unk_count": 0,
+      "text_preview": "Zvinhu zvinoratidza chivanhu chevanhu vemuZimbabwe zvakaiswa pasi. Pane katswanda karipo kakaiswa zvinhu zvinenge zvishinda zvichena. Koitawo kamwe kakagadzirwa sekaturi. Kakaga...",
+      "normalised_preview": "zvinhu zvinoratidza chivanhu chevanhu vemuzimbabwe zvakaiswa pasi. pane katswanda karipo kakaiswa zvinhu zvinenge zvishinda zvichena. koitawo kamwe kakagadzirwa sekaturi. kakaga...",
+      "char_tokens_preview": "z v i n h u   z v i n o r a t i d z a   c h i v a n h u   c",
+      "custom_tokens_preview": "zv i nh u   zv i n o r a t i dz a   ch i v a nh u   ch e v a nh u  "
+    },
+    {
+      "source_id": "sna_33005",
+      "speaker_id": "0",
+      "duration": 26.61,
+      "token_reduction": 53,
+      "token_reduction_pct": 11.99,
+      "unk_count": 0,
+      "text_preview": "Nzvimbo inemasimbi emagetsi nezvunhu zvemagetsi yakachengetedzwa. Yakavakirwa neruzhowa uye yakaiswa fenzi pamusoro pechidziro kuti vanhu vasapinde mukati. Imomo munezvinhu zvin...",
+      "normalised_preview": "nzvimbo inemasimbi emagetsi nezvunhu zvemagetsi yakachengetedzwa. yakavakirwa neruzhowa uye yakaiswa fenzi pamusoro pechidziro kuti vanhu vasapinde mukati. imomo munezvinhu zvin...",
+      "char_tokens_preview": "n z v i m b o   i n e m a s i m b i   e m a g e t s i   n e",
+      "custom_tokens_preview": "nzv i mb o   i n e m a s i mb i   e m a g e ts i   n e zv u nh u  "
+    },
+    {
+      "source_id": "sna_58607",
+      "speaker_id": "0",
+      "duration": 28.47,
+      "token_reduction": 52,
+      "token_reduction_pct": 11.95,
+      "unk_count": 0,
+      "text_preview": "Zvinwiwa zvakasiyana siyana zviri muchingoro. Panze pechingoro pakaiswa mifananidzo yezvinwiwa zvacho zvinowanikwa. Zvinoiswa muchingoro ichi kuti zvirambe zvichitonhora saka an...",
+      "normalised_preview": "zvinwiwa zvakasiyana siyana zviri muchingoro. panze pechingoro pakaiswa mifananidzo yezvinwiwa zvacho zvinowanikwa. zvinoiswa muchingoro ichi kuti zvirambe zvichitonhora saka an...",
+      "char_tokens_preview": "z v i n w i w a   z v a k a s i y a n a   s i y a n a   z v",
+      "custom_tokens_preview": "zv i n w i w a   zv a k a s i y a n a   s i y a n a   zv i r i"
+    },
+    {
+      "source_id": "sna_12184",
+      "speaker_id": "0",
+      "duration": 25.38,
+      "token_reduction": 51,
+      "token_reduction_pct": 12.98,
+      "unk_count": 0,
+      "text_preview": "Nzimbo yakarongedzwa zvinhu zvakasiyana zvekutengesa pane zve vanhu kadzi koita zvevana vadiki poita zvevanhu rune uye zvese zvakapfekedzwa pazvidhori kuti vanhu vazvione panosa...",
+      "normalised_preview": "nzimbo yakarongedzwa zvinhu zvakasiyana zvekutengesa pane zve vanhu kadzi koita zvevana vadiki poita zvevanhu rune uye zvese zvakapfekedzwa pazvidhori kuti vanhu vazvione panosa...",
+      "char_tokens_preview": "n z i m b o   y a k a r o n g e d z w a   z v i n h u   z v",
+      "custom_tokens_preview": "nz i mb o   y a k a r o ng e dz w a   zv i nh u   zv a k a s i y a"
+    },
+    {
+      "source_id": "sna_60222",
+      "speaker_id": "28",
+      "duration": 27.84,
+      "token_reduction": 50,
+      "token_reduction_pct": 14.53,
+      "unk_count": 0,
+      "text_preview": "Nzvimbo inoratidza kuti inotengeswa hembe sezvo ine zvidhori zvizhinji zvakapfekedzwa hembe dzakasiyana itsva dzichiratidza kuti dziri kutengeswa. Nechekumberi tiri kuona shangu...",
+      "normalised_preview": "nzvimbo inoratidza kuti inotengeswa hembe sezvo ine zvidhori zvizhinji zvakapfekedzwa hembe dzakasiyana itsva dzichiratidza kuti dziri kutengeswa. nechekumberi tiri kuona shangu...",
+      "char_tokens_preview": "n z v i m b o   i n o r a t i d z a   k u t i   i n o t e n",
+      "custom_tokens_preview": "nzv i mb o   i n o r a t i dz a   k u t i   i n o t e ng e sw a  "
+    },
+    {
+      "source_id": "sna_49753",
+      "speaker_id": "0",
+      "duration": 28.23,
+      "token_reduction": 50,
+      "token_reduction_pct": 13.37,
+      "unk_count": 0,
+      "text_preview": "Zvinhu zvinoshandiswa nevanhu vachiita zvemasvikiro, nemudzimu nemashavi. Pane chikasha chiripo chefodya. Poitawo nhekwe mbiri. Poita chitende chakaiswa bute rinozobviswa richii...",
+      "normalised_preview": "zvinhu zvinoshandiswa nevanhu vachiita zvemasvikiro, nemudzimu nemashavi. pane chikasha chiripo chefodya. poitawo nhekwe mbiri. poita chitende chakaiswa bute rinozobviswa richii...",
+      "char_tokens_preview": "z v i n h u   z v i n o s h a n d i s w a   n e v a n h u  ",
+      "custom_tokens_preview": "zv i nh u   zv i n o sh a nd i sw a   n e v a nh u   v a ch i i t a"
+    },
+    {
+      "source_id": "sna_50199",
+      "speaker_id": "0",
+      "duration": 27.21,
+      "token_reduction": 49,
+      "token_reduction_pct": 11.42,
+      "unk_count": 0,
+      "text_preview": "Nzvimbo ine dzimba dzakashongedzwa zvakanaka zvikuru. Dzimba idzi dzakamira dzimwe dzine madendenedza dzine matenga emahuswa. Panoratidza kuti panhu panogona kusvika vanhu vachi...",
+      "normalised_preview": "nzvimbo ine dzimba dzakashongedzwa zvakanaka zvikuru. dzimba idzi dzakamira dzimwe dzine madendenedza dzine matenga emahuswa. panoratidza kuti panhu panogona kusvika vanhu vachi...",
+      "char_tokens_preview": "n z v i m b o   i n e   d z i m b a   d z a k a s h o n g e",
+      "custom_tokens_preview": "nzv i mb o   i n e   dz i mb a   dz a k a sh o ng e dz w a   zv a k a"
+    },
+    {
+      "source_id": "sna_85376",
+      "speaker_id": "4",
+      "duration": 26.7,
+      "token_reduction": 48,
+      "token_reduction_pct": 14.63,
+      "unk_count": 0,
+      "text_preview": "Zvidhori zvakashongedzwa zvakapfeka zvimwe zvakagadzirwa musoro zvimwe zvakapfeka madhuku. Zvakapfeka zvishongo zvemumusoro zvinamabhidzi zvineruvara rwebhurauni uyezve zvakagad...",
+      "normalised_preview": "zvidhori zvakashongedzwa zvakapfeka zvimwe zvakagadzirwa musoro zvimwe zvakapfeka madhuku. zvakapfeka zvishongo zvemumusoro zvinamabhidzi zvineruvara rwebhurauni uyezve zvakagad...",
+      "char_tokens_preview": "z v i d h o r i   z v a k a s h o n g e d z w a   z v a k a",
+      "custom_tokens_preview": "zv i dh o r i   zv a k a sh o ng e dz w a   zv a k a pf e k a   zv i"
+    },
+    {
+      "source_id": "sna_71475",
+      "speaker_id": "32",
+      "duration": 25.71,
+      "token_reduction": 48,
+      "token_reduction_pct": 13.3,
+      "unk_count": 0,
+      "text_preview": "Nzvimbo inotengeswa zvokushandisa muzvikoro nechepamberi pane zvekunyoresa zvevana zvemu zvikoro zviwanzo shandiswa nevana vanenge vari mazera madiki izvi zvinopenda zvakasiyana...",
+      "normalised_preview": "nzvimbo inotengeswa zvokushandisa muzvikoro nechepamberi pane zvekunyoresa zvevana zvemu zvikoro zviwanzo shandiswa nevana vanenge vari mazera madiki izvi zvinopenda zvakasiyana...",
+      "char_tokens_preview": "n z v i m b o   i n o t e n g e s w a   z v o k u s h a n d",
+      "custom_tokens_preview": "nzv i mb o   i n o t e ng e sw a   zv o k u sh a nd i s a   m u zv i"
+    },
+    {
+      "source_id": "sna_29310",
+      "speaker_id": "0",
+      "duration": 24.42,
+      "token_reduction": 47,
+      "token_reduction_pct": 13.17,
+      "unk_count": 0,
+      "text_preview": "Zvitoro zvakavakwa zvakaitwa mudhadhadha kuti vanhu vawane pekutengera. Pane zvimwe zviri zvine denga riripasi zvinoti chimwe chakapendwa chimwe hachina. Uye chimwe chacho chaka...",
+      "normalised_preview": "zvitoro zvakavakwa zvakaitwa mudhadhadha kuti vanhu vawane pekutengera. pane zvimwe zviri zvine denga riripasi zvinoti chimwe chakapendwa chimwe hachina. uye chimwe chacho chaka...",
+      "char_tokens_preview": "z v i t o r o   z v a k a v a k w a   z v a k a i t w a   m",
+      "custom_tokens_preview": "zv i t o r o   zv a k a v a k w a   zv a k a i t w a   m u dh a"
+    }
+  ],
+  "unk_examples": [
+    {
+      "source_id": "sna_60916",
+      "speaker_id": "31",
+      "duration": 18.06,
+      "token_reduction": 18,
+      "token_reduction_pct": 9.18,
+      "unk_count": 3,
+      "text_preview": "Imba yekurarira inoratidza sekuti ndeye pahotera. Pane mubhedha wakawaridzwa zvakanaka chose uye pekugarira munhu achi chinja mvatya. Tinoona pane pillow yekutsamhira uye maLigh...",
+      "normalised_preview": "imba yekurarira inoratidza sekuti ndeye pahotera. pane mubhedha wakawaridzwa zvakanaka chose uye pekugarira munhu achi chinja mvatya. tinoona pane pillow yekutsamhira uye maligh...",
+      "char_tokens_preview": "i m b a   y e k u r a r i r a   i n o r a t i d z a   s e k",
+      "custom_tokens_preview": "i mb a   y e k u r a r i r a   i n o r a t i dz a   s e k u t"
+    },
+    {
+      "source_id": "sna_52961",
+      "speaker_id": "29",
+      "duration": 15.57,
+      "token_reduction": 12,
+      "token_reduction_pct": 7.19,
+      "unk_count": 6,
+      "text_preview": "Pane imwe tafura pakagadzikwa chigubu chine chinwiwa. Chinwiwa ichi chine ruvara rurema. Padumbu regubhu ichi pakanyorwa kunzi, 'Coca-cola original taste, less sugar'.",
+      "normalised_preview": "pane imwe tafura pakagadzikwa chigubu chine chinwiwa. chinwiwa ichi chine ruvara rurema. padumbu regubhu ichi pakanyorwa kunzi, 'coca-cola original taste, less sugar'.",
+      "char_tokens_preview": "p a n e   i m w e   t a f u r a   p a k a g a d z i k w a  ",
+      "custom_tokens_preview": "p a n e   i m w e   t a f u r a   p a k a g a dz i k w a   ch"
+    },
+    {
+      "source_id": "sna_90453",
+      "speaker_id": "7",
+      "duration": 17.52,
+      "token_reduction": 7,
+      "token_reduction_pct": 3.68,
+      "unk_count": 1,
+      "text_preview": "Mota imwe chete yakamira padivi pemugwagwa wetara wegireyi. Ine nhamba pureti dzeku South Africa uye dzine mafafitera matema. Padivi payo pane sora diki pfupi regirini rakasanga...",
+      "normalised_preview": "mota imwe chete yakamira padivi pemugwagwa wetara wegireyi. ine nhamba pureti dzeku south africa uye dzine mafafitera matema. padivi payo pane sora diki pfupi regirini rakasanga...",
+      "char_tokens_preview": "m o t a   i m w e   c h e t e   y a k a m i r a   p a d i v",
+      "custom_tokens_preview": "m o t a   i m w e   ch e t e   y a k a m i r a   p a d i v i"
+    },
+    {
+      "source_id": "sna_51503",
+      "speaker_id": "33",
+      "duration": 13.44,
+      "token_reduction": 12,
+      "token_reduction_pct": 8.16,
+      "unk_count": 2,
+      "text_preview": "Murume arikupusha chingoro. Akapfeka hembe tsvuku nemu dhebhe we bhurauni. kurudyi kwakwe kune masimbi ne 'durawall' rakavakwa neruvara rwe gireyi.",
+      "normalised_preview": "murume arikupusha chingoro. akapfeka hembe tsvuku nemu dhebhe we bhurauni. kurudyi kwakwe kune masimbi ne 'durawall' rakavakwa neruvara rwe gireyi.",
+      "char_tokens_preview": "m u r u m e   a r i k u p u s h a   c h i n g o r o .   a k",
+      "custom_tokens_preview": "m u r u m e   a r i k u p u sh a   ch i ng o r o .   a k a pf e"
+    },
+    {
+      "source_id": "sna_51512",
+      "speaker_id": "6",
+      "duration": 18.93,
+      "token_reduction": 8,
+      "token_reduction_pct": 4.76,
+      "unk_count": 2,
+      "text_preview": "Bhazi guru rinotakura vanhu riri pamugwagwa mukuru wetara. Rakanyorwa padumbu kuti City Link. Rine ruvara ruchena muviri wose. Bhazi iri rakananga kuguta guru reHarare.",
+      "normalised_preview": "bhazi guru rinotakura vanhu riri pamugwagwa mukuru wetara. rakanyorwa padumbu kuti city link. rine ruvara ruchena muviri wose. bhazi iri rakananga kuguta guru reharare.",
+      "char_tokens_preview": "b h a z i   g u r u   r i n o t a k u r a   v a n h u   r i",
+      "custom_tokens_preview": "bh a z i   g u r u   r i n o t a k u r a   v a nh u   r i r i"
+    },
+    {
+      "source_id": "sna_41272",
+      "speaker_id": "29",
+      "duration": 15.51,
+      "token_reduction": 13,
+      "token_reduction_pct": 8.39,
+      "unk_count": 1,
+      "text_preview": "Nechepakiti pedhorobha pane mota dzirikufamba. Imwe yemota iyi nhema yakanyorwa kuti Destiny Taxis. Nechekure kwemota idzi kune zvivakwa zvemidurikidzanwa.",
+      "normalised_preview": "nechepakiti pedhorobha pane mota dzirikufamba. imwe yemota iyi nhema yakanyorwa kuti destiny taxis. nechekure kwemota idzi kune zvivakwa zvemidurikidzanwa.",
+      "char_tokens_preview": "n e c h e p a k i t i   p e d h o r o b h a   p a n e   m o",
+      "custom_tokens_preview": "n e ch e p a k i t i   p e dh o r o bh a   p a n e   m o t a  "
+    },
+    {
+      "source_id": "sna_36934",
+      "speaker_id": "35",
+      "duration": 18.45,
+      "token_reduction": 32,
+      "token_reduction_pct": 14.22,
+      "unk_count": 1,
+      "text_preview": "Zvishongo zvinoshandiswa nevanhu vemuAfrica. Zvishongo zvacho zvinemavara akasiyana-siyana. Zvimwe ndezveyero zvimwe ndezveorenji zvimwe zvineruvara rwebhuruu. Zvishongo zvacho ...",
+      "normalised_preview": "zvishongo zvinoshandiswa nevanhu vemuafrica. zvishongo zvacho zvinemavara akasiyana-siyana. zvimwe ndezveyero zvimwe ndezveorenji zvimwe zvineruvara rwebhuruu. zvishongo zvacho ...",
+      "char_tokens_preview": "z v i s h o n g o   z v i n o s h a n d i s w a   n e v a n",
+      "custom_tokens_preview": "zv i sh o ng o   zv i n o sh a nd i sw a   n e v a nh u   v e m u a"
+    },
+    {
+      "source_id": "sna_5548",
+      "speaker_id": "28",
+      "duration": 24.45,
+      "token_reduction": 23,
+      "token_reduction_pct": 7.88,
+      "unk_count": 1,
+      "text_preview": "Mudhuri urikuratidza kuti urikudhirowewa zvidhori zviya zvinofarirwa nevana vadiki. Zvichibva zvaita kuti tifungidzire kuti apa panodzidzirwa nevana vezera rechidiki vetingati v...",
+      "normalised_preview": "mudhuri urikuratidza kuti urikudhirowewa zvidhori zviya zvinofarirwa nevana vadiki. zvichibva zvaita kuti tifungidzire kuti apa panodzidzirwa nevana vezera rechidiki vetingati v...",
+      "char_tokens_preview": "m u d h u r i   u r i k u r a t i d z a   k u t i   u r i k",
+      "custom_tokens_preview": "m u dh u r i   u r i k u r a t i dz a   k u t i   u r i k u dh"
+    },
+    {
+      "source_id": "sna_96401",
+      "speaker_id": "28",
+      "duration": 18.42,
+      "token_reduction": 29,
+      "token_reduction_pct": 12.89,
+      "unk_count": 1,
+      "text_preview": "Nzvimbo yakapfumba inoratidza kuti inofambwa nemhuka kana nezvipfuwo zvakawanda. Nechekumberi kwacho tirikuwona miti midoko nemikuru ine mashizha mashoma zvichibva zvqita kuti t...",
+      "normalised_preview": "nzvimbo yakapfumba inoratidza kuti inofambwa nemhuka kana nezvipfuwo zvakawanda. nechekumberi kwacho tirikuwona miti midoko nemikuru ine mashizha mashoma zvichibva zvqita kuti t...",
+      "char_tokens_preview": "n z v i m b o   y a k a p f u m b a   i n o r a t i d z a  ",
+      "custom_tokens_preview": "nzv i mb o   y a k a pf u mb a   i n o r a t i dz a   k u t i   i"
+    },
+    {
+      "source_id": "sna_96469",
+      "speaker_id": "14",
+      "duration": 22.89,
+      "token_reduction": 12,
+      "token_reduction_pct": 8.22,
+      "unk_count": 1,
+      "text_preview": "Miti inosanganisira misasa nemi \"jacaranda\"\" irikukura iripamberi pedzimba. Muti umwe chete ndiyo inemashizha asimimwe yese yakadonedza mashizha.\"",
+      "normalised_preview": "miti inosanganisira misasa nemi \"jacaranda\"\" irikukura iripamberi pedzimba. muti umwe chete ndiyo inemashizha asimimwe yese yakadonedza mashizha.\"",
+      "char_tokens_preview": "m i t i   i n o s a n g a n i s i r a   m i s a s a   n e m",
+      "custom_tokens_preview": "m i t i   i n o s a ng a n i s i r a   m i s a s a   n e m i"
+    },
+    {
+      "source_id": "sna_96475",
+      "speaker_id": "29",
+      "duration": 21.15,
+      "token_reduction": 20,
+      "token_reduction_pct": 8.37,
+      "unk_count": 1,
+      "text_preview": "Nzvimbo inoratidzika se iri mudhorobha. Znvimbo iyi ine motokari nhemha iri kufamba pakati pemugwagwa. Kuritivi kwemugwagwa kune imba yemudurikidzwana. Pedyo nemugwagwa uyu zvek...",
+      "normalised_preview": "nzvimbo inoratidzika se iri mudhorobha. znvimbo iyi ine motokari nhemha iri kufamba pakati pemugwagwa. kuritivi kwemugwagwa kune imba yemudurikidzwana. pedyo nemugwagwa uyu zvek...",
+      "char_tokens_preview": "n z v i m b o   i n o r a t i d z i k a   s e   i r i   m u",
+      "custom_tokens_preview": "nzv i mb o   i n o r a t i dz i k a   s e   i r i   m u dh o r o"
+    },
+    {
+      "source_id": "sna_221",
+      "speaker_id": "28",
+      "duration": 75.115974,
+      "token_reduction": 12,
+      "token_reduction_pct": 12.0,
+      "unk_count": 1,
+      "text_preview": "Motokari zhinji dzemhando yakasiyana dzine ruvara dzakasiyana, dzimwe ichena, dzimwe ndedze\"silver\"\"",
+      "normalised_preview": "motokari zhinji dzemhando yakasiyana dzine ruvara dzakasiyana, dzimwe ichena, dzimwe ndedze\"silver\"\"",
+      "char_tokens_preview": "m o t o k a r i   z h i n j i   d z e m h a n d o   y a k a",
+      "custom_tokens_preview": "m o t o k a r i   zh i nj i   dz e mh a nd o   y a k a s i y a n"
+    }
+  ],
+  "notes": [
+    "Character baseline uses the same text normalization as the custom tokenizer.",
+    "This benchmark is intrinsic: it measures representation changes, not audio quality.",
+    "Frames-per-token is an alignment proxy derived from duration, sample rate, and hop length."
+  ]
+}

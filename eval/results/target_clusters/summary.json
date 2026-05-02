@@ -1,0 +1,246 @@
+{
+  "csv_path": "sna-metadata.csv",
+  "rows_analyzed": 15239,
+  "text_column": "transcription",
+  "clusters": [
+    "sv",
+    "zv",
+    "tsv",
+    "dzv",
+    "nzv",
+    "pf",
+    "ty",
+    "dy",
+    "bv",
+    "mv",
+    "ny"
+  ],
+  "unsupported_characters": [
+    {
+      "item": "l",
+      "count": 673
+    },
+    {
+      "item": "x",
+      "count": 24
+    },
+    {
+      "item": "0",
+      "count": 20
+    },
+    {
+      "item": "2",
+      "count": 18
+    },
+    {
+      "item": "1",
+      "count": 17
+    },
+    {
+      "item": "q",
+      "count": 14
+    },
+    {
+      "item": "9",
+      "count": 14
+    },
+    {
+      "item": "4",
+      "count": 11
+    },
+    {
+      "item": "3",
+      "count": 9
+    },
+    {
+      "item": "7",
+      "count": 5
+    },
+    {
+      "item": "8",
+      "count": 4
+    },
+    {
+      "item": "5",
+      "count": 2
+    }
+  ],
+  "cluster_summary": [
+    {
+      "cluster": "bv",
+      "utterance_count": 1426,
+      "exact_token_occurrences": 1658,
+      "raw_substring_occurrences": 1658,
+      "theoretical_token_savings": 1658,
+      "unk_tokens": 98,
+      "mean_char_tokens": 226.73772791023842,
+      "mean_custom_tokens": 206.57433380084152,
+      "mean_token_reduction_pct": 8.882912075205855,
+      "median_token_reduction_pct": 8.827719121836768,
+      "mean_char_frames_per_token": 8.524912600398475,
+      "mean_custom_frames_per_token": 9.361634873441945,
+      "mean_frames_per_token_gain": 0.8367222730434705
+    },
+    {
+      "cluster": "dy",
+      "utterance_count": 2086,
+      "exact_token_occurrences": 2458,
+      "raw_substring_occurrences": 2459,
+      "theoretical_token_savings": 2458,
+      "unk_tokens": 206,
+      "mean_char_tokens": 204.075263662512,
+      "mean_custom_tokens": 187.09875359539788,
+      "mean_token_reduction_pct": 8.249337619496753,
+      "median_token_reduction_pct": 8.080808080808081,
+      "mean_char_frames_per_token": 8.76124439703436,
+      "mean_custom_frames_per_token": 9.55146186135832,
+      "mean_frames_per_token_gain": 0.790217464323959
+    },
+    {
+      "cluster": "dzv",
+      "utterance_count": 264,
+      "exact_token_occurrences": 285,
+      "raw_substring_occurrences": 285,
+      "theoretical_token_savings": 570,
+      "unk_tokens": 35,
+      "mean_char_tokens": 205.3219696969697,
+      "mean_custom_tokens": 187.2159090909091,
+      "mean_token_reduction_pct": 8.843928374865191,
+      "median_token_reduction_pct": 8.526675932855767,
+      "mean_char_frames_per_token": 9.06873618341812,
+      "mean_custom_frames_per_token": 9.95549108812045,
+      "mean_frames_per_token_gain": 0.8867549047023306
+    },
+    {
+      "cluster": "mv",
+      "utterance_count": 1218,
+      "exact_token_occurrences": 1522,
+      "raw_substring_occurrences": 1522,
+      "theoretical_token_savings": 1522,
+      "unk_tokens": 69,
+      "mean_char_tokens": 207.30295566502463,
+      "mean_custom_tokens": 189.91625615763547,
+      "mean_token_reduction_pct": 8.311259840070738,
+      "median_token_reduction_pct": 8.24742268041237,
+      "mean_char_frames_per_token": 8.955419659861905,
+      "mean_custom_frames_per_token": 9.768560954312623,
+      "mean_frames_per_token_gain": 0.8131412944507179
+    },
+    {
+      "cluster": "ny",
+      "utterance_count": 3312,
+      "exact_token_occurrences": 4825,
+      "raw_substring_occurrences": 4825,
+      "theoretical_token_savings": 4825,
+      "unk_tokens": 651,
+      "mean_char_tokens": 209.05012077294685,
+      "mean_custom_tokens": 190.4927536231884,
+      "mean_token_reduction_pct": 8.839657192694373,
+      "median_token_reduction_pct": 8.733009410172826,
+      "mean_char_frames_per_token": 8.99775038814203,
+      "mean_custom_frames_per_token": 9.872970330726432,
+      "mean_frames_per_token_gain": 0.8752199425844012
+    },
+    {
+      "cluster": "nzv",
+      "utterance_count": 2984,
+      "exact_token_occurrences": 3600,
+      "raw_substring_occurrences": 3600,
+      "theoretical_token_savings": 7200,
+      "unk_tokens": 239,
+      "mean_char_tokens": 223.6209785522788,
+      "mean_custom_tokens": 202.8676273458445,
+      "mean_token_reduction_pct": 9.295351322378112,
+      "median_token_reduction_pct": 9.15032679738562,
+      "mean_char_frames_per_token": 8.350815405177308,
+      "mean_custom_frames_per_token": 9.211225791128618,
+      "mean_frames_per_token_gain": 0.8604103859513099
+    },
+    {
+      "cluster": "pf",
+      "utterance_count": 3807,
+      "exact_token_occurrences": 5612,
+      "raw_substring_occurrences": 5612,
+      "theoretical_token_savings": 5612,
+      "unk_tokens": 360,
+      "mean_char_tokens": 214.72366692934068,
+      "mean_custom_tokens": 196.39007092198582,
+      "mean_token_reduction_pct": 8.524472824781187,
+      "median_token_reduction_pct": 8.383233532934131,
+      "mean_char_frames_per_token": 8.914345053776051,
+      "mean_custom_frames_per_token": 9.748224636456781,
+      "mean_frames_per_token_gain": 0.8338795826807299
+    },
+    {
+      "cluster": "sv",
+      "utterance_count": 1831,
+      "exact_token_occurrences": 2078,
+      "raw_substring_occurrences": 2457,
+      "theoretical_token_savings": 2078,
+      "unk_tokens": 128,
+      "mean_char_tokens": 197.53741125068268,
+      "mean_custom_tokens": 180.800655379574,
+      "mean_token_reduction_pct": 8.359136029905514,
+      "median_token_reduction_pct": 8.256880733944955,
+      "mean_char_frames_per_token": 9.33577851938531,
+      "mean_custom_frames_per_token": 10.187385379524697,
+      "mean_frames_per_token_gain": 0.8516068601393876
+    },
+    {
+      "cluster": "tsv",
+      "utterance_count": 3135,
+      "exact_token_occurrences": 3614,
+      "raw_substring_occurrences": 3614,
+      "theoretical_token_savings": 7228,
+      "unk_tokens": 305,
+      "mean_char_tokens": 209.222009569378,
+      "mean_custom_tokens": 190.60925039872407,
+      "mean_token_reduction_pct": 8.90657560582646,
+      "median_token_reduction_pct": 8.771929824561402,
+      "mean_char_frames_per_token": 9.158806720572231,
+      "mean_custom_frames_per_token": 10.059534685891853,
+      "mean_frames_per_token_gain": 0.9007279653196214
+    },
+    {
+      "cluster": "ty",
+      "utterance_count": 307,
+      "exact_token_occurrences": 382,
+      "raw_substring_occurrences": 382,
+      "theoretical_token_savings": 382,
+      "unk_tokens": 107,
+      "mean_char_tokens": 236.01302931596092,
+      "mean_custom_tokens": 214.05863192182412,
+      "mean_token_reduction_pct": 9.276401715080445,
+      "median_token_reduction_pct": 9.183673469387756,
+      "mean_char_frames_per_token": 8.099339743491795,
+      "mean_custom_frames_per_token": 8.923714232898222,
+      "mean_frames_per_token_gain": 0.8243744894064271
+    },
+    {
+      "cluster": "zv",
+      "utterance_count": 9215,
+      "exact_token_occurrences": 28194,
+      "raw_substring_occurrences": 30943,
+      "theoretical_token_savings": 28194,
+      "unk_tokens": 886,
+      "mean_char_tokens": 213.6914812805209,
+      "mean_custom_tokens": 194.8213781877374,
+      "mean_token_reduction_pct": 8.82243548367241,
+      "median_token_reduction_pct": 8.695652173913043,
+      "mean_char_frames_per_token": 8.790102749684328,
+      "mean_custom_frames_per_token": 9.64461378334887,
+      "mean_frames_per_token_gain": 0.8545110336645418
+    }
+  ],
+  "plot_paths": [
+    "eval/results/target_clusters/plots/cluster_token_occurrences.png",
+    "eval/results/target_clusters/plots/cluster_utterance_coverage.png",
+    "eval/results/target_clusters/plots/cluster_token_reduction_pct.png",
+    "eval/results/target_clusters/plots/cluster_frames_per_token_gain.png"
+  ],
+  "notes": [
+    "Cluster presence is measured by exact token matches under the custom Shona tokenizer.",
+    "Raw substring counts are included as a reference and may exceed token counts for nested strings such as 'zv' inside 'nzv'.",
+    "Frames-per-token is an alignment proxy derived from duration, sample rate, and hop length."
+  ]
+}

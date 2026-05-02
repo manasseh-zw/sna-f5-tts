@@ -54,8 +54,34 @@ def normalize_text(text: str) -> str:
 
 
 def normalize_shona_text(text: str) -> str:
-    """Shona-facing alias for the repo's lightweight text cleaner."""
-    return normalize_text(text)
+    """
+    Shona-specific text normaliser.
+
+    Key differences vs. the generic cleaner:
+    - Preserves straight apostrophes used in Shona orthography (n'anga, n'ombe)
+    - Preserves hyphens that separate Shona prefix morphemes
+    - Strips characters outside the modern Standard Shona Latin orthography
+    - Does NOT perform diacritic stripping (there are no canonical diacritics in
+      modern Standard Shona)
+    """
+    if not text:
+        return ""
+
+    text = unicodedata.normalize("NFC", text)
+    text = text.lower()
+
+    # Normalise curly/backtick apostrophes to straight apostrophe
+    text = text.replace("\u2019", "'").replace("\u2018", "'").replace("`", "'")
+
+    # Normalise dashes
+    text = text.replace("\u2014", " ").replace("\u2013", "-")
+
+    # Strip characters not found in standard Shona text
+    # Allowed: a-z, digits, space, apostrophe, hyphen, basic punctuation
+    text = re.sub(r"[^a-z0-9 ',\.\-\?!:;\"]", " ", text)
+    text = re.sub(r" {2,}", " ", text).strip()
+
+    return text
 
 
 def normalize_swahili_text(text: str) -> str:

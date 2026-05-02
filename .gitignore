@@ -52,3 +52,4 @@ outputs/local_hf_test/
 # Local env/tooling
 .venv/
 .hf-cache/
+sna-metadata.csv

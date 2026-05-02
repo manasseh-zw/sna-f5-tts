@@ -1,0 +1,936 @@
+{
+  "csv_path": "sna-metadata.csv",
+  "rows_analyzed": 15239,
+  "columns": [
+    "source_id",
+    "speaker_id",
+    "gender",
+    "transcription",
+    "quality_score",
+    "duration",
+    "file_name"
+  ],
+  "text_column": "transcription",
+  "missing_values": {},
+  "invalid_numeric_fields": {
+    "quality_score": 16,
+    "duration": 5
+  },
+  "speaker_distribution": {
+    "unique_speakers": 46,
+    "top_speakers": [
+      {
+        "item": "28",
+        "count": 1682
+      },
+      {
+        "item": "29",
+        "count": 1490
+      },
+      {
+        "item": "0",
+        "count": 1381
+      },
+      {
+        "item": "1",
+        "count": 867
+      },
+      {
+        "item": "2",
+        "count": 708
+      },
+      {
+        "item": "32",
+        "count": 700
+      },
+      {
+        "item": "30",
+        "count": 633
+      },
+      {
+        "item": "31",
+        "count": 618
+      },
+      {
+        "item": "3",
+        "count": 461
+      },
+      {
+        "item": "4",
+        "count": 461
+      },
+      {
+        "item": "6",
+        "count": 442
+      },
+      {
+        "item": "33",
+        "count": 424
+      }
+    ]
+  },
+  "gender_distribution": {
+    "Male": 7163,
+    "Female": 7420,
+    "Unknown": 656
+  },
+  "duration_seconds": {
+    "count": 15234,
+    "min": 5.52,
+    "max": 75.115974,
+    "mean": 18.574227807010605,
+    "median": 17.73,
+    "p95": 26.760000000000005
+  },
+  "quality_score": {
+    "count": 15223,
+    "min": 20.776432,
+    "max": 89.28307,
+    "mean": 67.3920798131775,
+    "median": 70.723816,
+    "p95": 83.45419599999998
+  },
+  "transcription_shape": {
+    "characters": {
+      "count": 15239,
+      "min": 29,
+      "max": 488,
+      "mean": 197.453835553514,
+      "median": 191,
+      "p95": 311.0
+    },
+    "words": {
+      "count": 15239,
+      "min": 4,
+      "max": 62,
+      "mean": 24.172386639543276,
+      "median": 23,
+      "p95": 38.0
+    },
+    "sentences": {
+      "count": 15239,
+      "min": 1,
+      "max": 10,
+      "mean": 2.799658770260516,
+      "median": 3,
+      "p95": 5.0
+    }
+  },
+  "transcription_inventory": {
+    "unique_character_count": 42,
+    "unique_characters": [
+      " ",
+      "!",
+      "\"",
+      "'",
+      ",",
+      "-",
+      ".",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8",
+      "9",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "q",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "w",
+      "x",
+      "y",
+      "z"
+    ],
+    "top_characters": [
+      {
+        "item": "a",
+        "count": 450436
+      },
+      {
+        "item": "i",
+        "count": 260625
+      },
+      {
+        "item": "e",
+        "count": 188042
+      },
+      {
+        "item": "u",
+        "count": 184839
+      },
+      {
+        "item": "r",
+        "count": 169341
+      },
+      {
+        "item": "n",
+        "count": 164920
+      },
+      {
+        "item": "k",
+        "count": 144328
+      },
+      {
+        "item": "m",
+        "count": 141776
+      },
+      {
+        "item": "o",
+        "count": 108993
+      },
+      {
+        "item": "v",
+        "count": 96134
+      },
+      {
+        "item": "h",
+        "count": 90295
+      },
+      {
+        "item": "w",
+        "count": 84387
+      },
+      {
+        "item": "z",
+        "count": 82783
+      },
+      {
+        "item": "t",
+        "count": 76540
+      },
+      {
+        "item": "d",
+        "count": 68235
+      },
+      {
+        "item": "s",
+        "count": 58398
+      },
+      {
+        "item": "p",
+        "count": 48911
+      },
+      {
+        "item": "b",
+        "count": 45882
+      },
+      {
+        "item": "y",
+        "count": 43119
+      },
+      {
+        "item": ".",
+        "count": 41798
+      },
+      {
+        "item": "g",
+        "count": 39900
+      },
+      {
+        "item": "c",
+        "count": 36166
+      },
+      {
+        "item": "f",
+        "count": 15542
+      },
+      {
+        "item": ",",
+        "count": 7666
+      },
+      {
+        "item": "j",
+        "count": 4537
+      },
+      {
+        "item": "l",
+        "count": 673
+      },
+      {
+        "item": "\"",
+        "count": 594
+      },
+      {
+        "item": "-",
+        "count": 563
+      },
+      {
+        "item": "'",
+        "count": 313
+      },
+      {
+        "item": "x",
+        "count": 24
+      }
+    ],
+    "top_punctuation": [
+      {
+        "item": ".",
+        "count": 41798
+      },
+      {
+        "item": ",",
+        "count": 7666
+      },
+      {
+        "item": "\"",
+        "count": 594
+      },
+      {
+        "item": "'",
+        "count": 313
+      },
+      {
+        "item": "!",
+        "count": 1
+      }
+    ],
+    "top_custom_tokens": [
+      {
+        "item": "a",
+        "count": 450436
+      },
+      {
+        "item": " ",
+        "count": 353124
+      },
+      {
+        "item": "i",
+        "count": 260625
+      },
+      {
+        "item": "e",
+        "count": 188042
+      },
+      {
+        "item": "u",
+        "count": 184839
+      },
+      {
+        "item": "r",
+        "count": 169341
+      },
+      {
+        "item": "k",
+        "count": 144328
+      },
+      {
+        "item": "m",
+        "count": 111830
+      },
+      {
+        "item": "o",
+        "count": 108993
+      },
+      {
+        "item": "n",
+        "count": 107135
+      },
+      {
+        "item": "w",
+        "count": 78440
+      },
+      {
+        "item": "t",
+        "count": 69341
+      },
+      {
+        "item": "v",
+        "count": 52351
+      },
+      {
+        "item": "p",
+        "count": 43299
+      },
+      {
+        "item": ".",
+        "count": 41798
+      },
+      {
+        "item": "dz",
+        "count": 36267
+      },
+      {
+        "item": "ch",
+        "count": 35529
+      },
+      {
+        "item": "y",
+        "count": 35454
+      },
+      {
+        "item": "s",
+        "count": 34980
+      },
+      {
+        "item": "zv",
+        "count": 28194
+      },
+      {
+        "item": "mb",
+        "count": 25669
+      },
+      {
+        "item": "g",
+        "count": 22733
+      },
+      {
+        "item": "ng",
+        "count": 17167
+      },
+      {
+        "item": "nd",
+        "count": 14302
+      },
+      {
+        "item": "nh",
+        "count": 12364
+      },
+      {
+        "item": "f",
+        "count": 9930
+      },
+      {
+        "item": "bh",
+        "count": 9118
+      },
+      {
+        "item": "b",
+        "count": 9112
+      },
+      {
+        "item": "sh",
+        "count": 8901
+      },
+      {
+        "item": "h",
+        "count": 8625
+      }
+    ],
+    "top_multigraph_tokens": [
+      {
+        "item": "dz",
+        "count": 36267
+      },
+      {
+        "item": "ch",
+        "count": 35529
+      },
+      {
+        "item": "zv",
+        "count": 28194
+      },
+      {
+        "item": "mb",
+        "count": 25669
+      },
+      {
+        "item": "ng",
+        "count": 17167
+      },
+      {
+        "item": "nd",
+        "count": 14302
+      },
+      {
+        "item": "nh",
+        "count": 12364
+      },
+      {
+        "item": "bh",
+        "count": 9118
+      },
+      {
+        "item": "sh",
+        "count": 8901
+      },
+      {
+        "item": "dh",
+        "count": 6330
+      },
+      {
+        "item": "sw",
+        "count": 5622
+      },
+      {
+        "item": "pf",
+        "count": 5612
+      },
+      {
+        "item": "ny",
+        "count": 4825
+      },
+      {
+        "item": "zh",
+        "count": 4166
+      },
+      {
+        "item": "tsv",
+        "count": 3614
+      },
+      {
+        "item": "nzv",
+        "count": 3600
+      },
+      {
+        "item": "nz",
+        "count": 3294
+      },
+      {
+        "item": "ts",
+        "count": 3203
+      },
+      {
+        "item": "vh",
+        "count": 2832
+      },
+      {
+        "item": "dy",
+        "count": 2458
+      }
+    ],
+    "unsupported_characters": [
+      {
+        "item": "l",
+        "count": 673
+      },
+      {
+        "item": "x",
+        "count": 24
+      },
+      {
+        "item": "0",
+        "count": 20
+      },
+      {
+        "item": "2",
+        "count": 18
+      },
+      {
+        "item": "1",
+        "count": 17
+      },
+      {
+        "item": "q",
+        "count": 14
+      },
+      {
+        "item": "9",
+        "count": 14
+      },
+      {
+        "item": "4",
+        "count": 11
+      },
+      {
+        "item": "3",
+        "count": 9
+      },
+      {
+        "item": "7",
+        "count": 5
+      },
+      {
+        "item": "8",
+        "count": 4
+      },
+      {
+        "item": "5",
+        "count": 2
+      }
+    ]
+  },
+  "sample_rows": [
+    {
+      "source_id": "sna_19487",
+      "speaker_id": "28",
+      "gender": "Male",
+      "duration": 14.01,
+      "quality_score": 76.211266,
+      "text_preview": "Mudhuri mikuru mirefu yekuturikidzanwa yakanaka inoratidza kuti pakati pedhorobha sezvo murimo munowanikwa midhuri yakadai yakanaka zvakadai."
+    },
+    {
+      "source_id": "sna_19442",
+      "speaker_id": "5",
+      "gender": "Female",
+      "duration": 16.53,
+      "quality_score": 67.24549,
+      "text_preview": "Pamagirosa. Panotengeswa kudya kwakabikwa. Pakavakwa chikicheni chine matafura. Muchikicheni umu munevo mabhagidhi machena maviri zvekare pane chiutsi chiripo."
+    },
+    {
+      "source_id": "sna_19431",
+      "speaker_id": "30",
+      "gender": "Male",
+      "duration": 18.09,
+      "quality_score": 79.969025,
+      "text_preview": "Bapiro rendege rine ruvara rweyero nerutsvuku rakaiswa mufananidzo weshiri,kurutivi pane ndege dzakamira, uye pane mudhuri wakakura."
+    },
+    {
+      "source_id": "sna_19418",
+      "speaker_id": "36",
+      "gender": "Male",
+      "duration": 18.69,
+      "quality_score": 88.25406,
+      "text_preview": "Mudhorobha mune motikari dzakawanda dzakamira. Paine munhu mumwe chete ari kupfuura pamugwagwa une tara. Mune dzimba dzemunhurikidzwa nezvitoro."
+    },
+    {
+      "source_id": "sna_19464",
+      "speaker_id": "8",
+      "gender": "Female",
+      "duration": 19.83,
+      "quality_score": 83.82124,
+      "text_preview": "Mifananidzo mitatu yematura enhumbi, kutaridza munochengeterwa mbatya. Pane magirazi anoshandiswa sechionioni kana munhu apedza kuzora mafuta kana kupfeka, kuti aone kana apfeka..."
+    },
+    {
+      "source_id": "sna_19499",
+      "speaker_id": "7",
+      "gender": "Female",
+      "duration": 18.57,
+      "quality_score": 67.38133,
+      "text_preview": "Dzimba dziri mujinga megomo rine miti yakawanda ine mashizha egirini. Gomo rakareba, dzimba idzi dzine matenga ema masabhesitosi egireyi uye mafafitera. Chidziro chadzo ndedze k..."
+    },
+    {
+      "source_id": "sna_19473",
+      "speaker_id": "30",
+      "gender": "Male",
+      "duration": 23.73,
+      "quality_score": 74.799774,
+      "text_preview": "Maruva akasiyana siyana. Mamwe akadyarwa pasi, mamwe ari mutinhi rerata mamwe ari mubhakiti guru repurasitiki. Parutivi pane mudhuri wakavakwa nezvidhinha zvakakura."
+    },
+    {
+      "source_id": "sna_68608",
+      "speaker_id": "2",
+      "gender": "Female",
+      "duration": 15.3,
+      "quality_score": 71.26744,
+      "text_preview": "Churu icho chinonyanya kumunya nemujuru chiri kuratidza kuti chiri musango, mune miti pamwe chete nehuswa. Miti haina kunyanya kukurisa zvayo ine mashizha ayo ane ruvara rwe gir..."
+    }
+  ],
+  "unk_examples": [
+    {
+      "source_id": "sna_60916",
+      "speaker_id": "31",
+      "text_preview": "Imba yekurarira inoratidza sekuti ndeye pahotera. Pane mubhedha wakawaridzwa zvakanaka chose uye pekugarira munhu achi chinja mvatya. Tinoona pane pillow yekutsamhira uye maLigh...",
+      "normalised_preview": "imba yekurarira inoratidza sekuti ndeye pahotera. pane mubhedha wakawaridzwa zvakanaka chose uye pekugarira munhu achi chinja mvatya. tinoona pane pillow yekutsamhira uye maligh...",
+      "tokens_preview": [
+        "i",
+        "mb",
+        "a",
+        " ",
+        "y",
+        "e",
+        "k",
+        "u",
+        "r",
+        "a",
+        "r",
+        "i",
+        "r",
+        "a",
+        " ",
+        "i",
+        "n",
+        "o",
+        "r",
+        "a",
+        "t",
+        "i",
+        "dz",
+        "a",
+        " ",
+        "s",
+        "e",
+        "k",
+        "u",
+        "t"
+      ]
+    },
+    {
+      "source_id": "sna_52961",
+      "speaker_id": "29",
+      "text_preview": "Pane imwe tafura pakagadzikwa chigubu chine chinwiwa. Chinwiwa ichi chine ruvara rurema. Padumbu regubhu ichi pakanyorwa kunzi, 'Coca-cola original taste, less sugar'.",
+      "normalised_preview": "pane imwe tafura pakagadzikwa chigubu chine chinwiwa. chinwiwa ichi chine ruvara rurema. padumbu regubhu ichi pakanyorwa kunzi, 'coca-cola original taste, less sugar'.",
+      "tokens_preview": [
+        "p",
+        "a",
+        "n",
+        "e",
+        " ",
+        "i",
+        "m",
+        "w",
+        "e",
+        " ",
+        "t",
+        "a",
+        "f",
+        "u",
+        "r",
+        "a",
+        " ",
+        "p",
+        "a",
+        "k",
+        "a",
+        "g",
+        "a",
+        "dz",
+        "i",
+        "k",
+        "w",
+        "a",
+        " ",
+        "ch"
+      ]
+    },
+    {
+      "source_id": "sna_90453",
+      "speaker_id": "7",
+      "text_preview": "Mota imwe chete yakamira padivi pemugwagwa wetara wegireyi. Ine nhamba pureti dzeku South Africa uye dzine mafafitera matema. Padivi payo pane sora diki pfupi regirini rakasanga...",
+      "normalised_preview": "mota imwe chete yakamira padivi pemugwagwa wetara wegireyi. ine nhamba pureti dzeku south africa uye dzine mafafitera matema. padivi payo pane sora diki pfupi regirini rakasanga...",
+      "tokens_preview": [
+        "m",
+        "o",
+        "t",
+        "a",
+        " ",
+        "i",
+        "m",
+        "w",
+        "e",
+        " ",
+        "ch",
+        "e",
+        "t",
+        "e",
+        " ",
+        "y",
+        "a",
+        "k",
+        "a",
+        "m",
+        "i",
+        "r",
+        "a",
+        " ",
+        "p",
+        "a",
+        "d",
+        "i",
+        "v",
+        "i"
+      ]
+    },
+    {
+      "source_id": "sna_51503",
+      "speaker_id": "33",
+      "text_preview": "Murume arikupusha chingoro. Akapfeka hembe tsvuku nemu dhebhe we bhurauni. kurudyi kwakwe kune masimbi ne 'durawall' rakavakwa neruvara rwe gireyi.",
+      "normalised_preview": "murume arikupusha chingoro. akapfeka hembe tsvuku nemu dhebhe we bhurauni. kurudyi kwakwe kune masimbi ne 'durawall' rakavakwa neruvara rwe gireyi.",
+      "tokens_preview": [
+        "m",
+        "u",
+        "r",
+        "u",
+        "m",
+        "e",
+        " ",
+        "a",
+        "r",
+        "i",
+        "k",
+        "u",
+        "p",
+        "u",
+        "sh",
+        "a",
+        " ",
+        "ch",
+        "i",
+        "ng",
+        "o",
+        "r",
+        "o",
+        ".",
+        " ",
+        "a",
+        "k",
+        "a",
+        "pf",
+        "e"
+      ]
+    },
+    {
+      "source_id": "sna_51512",
+      "speaker_id": "6",
+      "text_preview": "Bhazi guru rinotakura vanhu riri pamugwagwa mukuru wetara. Rakanyorwa padumbu kuti City Link. Rine ruvara ruchena muviri wose. Bhazi iri rakananga kuguta guru reHarare.",
+      "normalised_preview": "bhazi guru rinotakura vanhu riri pamugwagwa mukuru wetara. rakanyorwa padumbu kuti city link. rine ruvara ruchena muviri wose. bhazi iri rakananga kuguta guru reharare.",
+      "tokens_preview": [
+        "bh",
+        "a",
+        "z",
+        "i",
+        " ",
+        "g",
+        "u",
+        "r",
+        "u",
+        " ",
+        "r",
+        "i",
+        "n",
+        "o",
+        "t",
+        "a",
+        "k",
+        "u",
+        "r",
+        "a",
+        " ",
+        "v",
+        "a",
+        "nh",
+        "u",
+        " ",
+        "r",
+        "i",
+        "r",
+        "i"
+      ]
+    },
+    {
+      "source_id": "sna_41272",
+      "speaker_id": "29",
+      "text_preview": "Nechepakiti pedhorobha pane mota dzirikufamba. Imwe yemota iyi nhema yakanyorwa kuti Destiny Taxis. Nechekure kwemota idzi kune zvivakwa zvemidurikidzanwa.",
+      "normalised_preview": "nechepakiti pedhorobha pane mota dzirikufamba. imwe yemota iyi nhema yakanyorwa kuti destiny taxis. nechekure kwemota idzi kune zvivakwa zvemidurikidzanwa.",
+      "tokens_preview": [
+        "n",
+        "e",
+        "ch",
+        "e",
+        "p",
+        "a",
+        "k",
+        "i",
+        "t",
+        "i",
+        " ",
+        "p",
+        "e",
+        "dh",
+        "o",
+        "r",
+        "o",
+        "bh",
+        "a",
+        " ",
+        "p",
+        "a",
+        "n",
+        "e",
+        " ",
+        "m",
+        "o",
+        "t",
+        "a",
+        " "
+      ]
+    },
+    {
+      "source_id": "sna_36934",
+      "speaker_id": "35",
+      "text_preview": "Zvishongo zvinoshandiswa nevanhu vemuAfrica. Zvishongo zvacho zvinemavara akasiyana-siyana. Zvimwe ndezveyero zvimwe ndezveorenji zvimwe zvineruvara rwebhuruu. Zvishongo zvacho ...",
+      "normalised_preview": "zvishongo zvinoshandiswa nevanhu vemuafrica. zvishongo zvacho zvinemavara akasiyana-siyana. zvimwe ndezveyero zvimwe ndezveorenji zvimwe zvineruvara rwebhuruu. zvishongo zvacho ...",
+      "tokens_preview": [
+        "zv",
+        "i",
+        "sh",
+        "o",
+        "ng",
+        "o",
+        " ",
+        "zv",
+        "i",
+        "n",
+        "o",
+        "sh",
+        "a",
+        "nd",
+        "i",
+        "sw",
+        "a",
+        " ",
+        "n",
+        "e",
+        "v",
+        "a",
+        "nh",
+        "u",
+        " ",
+        "v",
+        "e",
+        "m",
+        "u",
+        "a"
+      ]
+    },
+    {
+      "source_id": "sna_5548",
+      "speaker_id": "28",
+      "text_preview": "Mudhuri urikuratidza kuti urikudhirowewa zvidhori zviya zvinofarirwa nevana vadiki. Zvichibva zvaita kuti tifungidzire kuti apa panodzidzirwa nevana vezera rechidiki vetingati v...",
+      "normalised_preview": "mudhuri urikuratidza kuti urikudhirowewa zvidhori zviya zvinofarirwa nevana vadiki. zvichibva zvaita kuti tifungidzire kuti apa panodzidzirwa nevana vezera rechidiki vetingati v...",
+      "tokens_preview": [
+        "m",
+        "u",
+        "dh",
+        "u",
+        "r",
+        "i",
+        " ",
+        "u",
+        "r",
+        "i",
+        "k",
+        "u",
+        "r",
+        "a",
+        "t",
+        "i",
+        "dz",
+        "a",
+        " ",
+        "k",
+        "u",
+        "t",
+        "i",
+        " ",
+        "u",
+        "r",
+        "i",
+        "k",
+        "u",
+        "dh"
+      ]
+    }
+  ]
+}
